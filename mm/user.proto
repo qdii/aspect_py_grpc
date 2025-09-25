@@ -1,0 +1,5 @@
+edition = "2023";
+
+message User {
+  string name = 1;
+}
